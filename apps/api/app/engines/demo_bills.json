@@ -1,0 +1,247 @@
+{
+  "status": "DEMO_ONLY",
+  "source": "DEMO_DATASET_NOT_FOR_BILLING",
+  "profile_id": "demo-commercial-shop",
+  "items": [
+    {
+      "id": "demo-bill-2026-10",
+      "period": "2026-10",
+      "amount_inr": 19933,
+      "units_kwh": 2938,
+      "max_demand_kva": 40.4,
+      "power_factor": 0.93,
+      "confidence": "medium",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2026-09",
+      "period": "2026-09",
+      "amount_inr": 21174,
+      "units_kwh": 3140,
+      "max_demand_kva": 43.1,
+      "power_factor": 0.93,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2026-08",
+      "period": "2026-08",
+      "amount_inr": 25217,
+      "units_kwh": 3649,
+      "max_demand_kva": 49.8,
+      "power_factor": 0.89,
+      "confidence": "medium",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2026-07",
+      "period": "2026-07",
+      "amount_inr": 20800,
+      "units_kwh": 3080,
+      "max_demand_kva": 42.2,
+      "power_factor": 0.93,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2026-06",
+      "period": "2026-06",
+      "amount_inr": 19630,
+      "units_kwh": 2890,
+      "max_demand_kva": 39.6,
+      "power_factor": 0.93,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2026-05",
+      "period": "2026-05",
+      "amount_inr": 18616,
+      "units_kwh": 2725,
+      "max_demand_kva": 37.4,
+      "power_factor": 0.93,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2026-04",
+      "period": "2026-04",
+      "amount_inr": 17597,
+      "units_kwh": 2560,
+      "max_demand_kva": 35.1,
+      "power_factor": 0.93,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2026-03",
+      "period": "2026-03",
+      "amount_inr": 17185,
+      "units_kwh": 2493,
+      "max_demand_kva": 34.2,
+      "power_factor": 0.94,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2026-02",
+      "period": "2026-02",
+      "amount_inr": 17527,
+      "units_kwh": 2549,
+      "max_demand_kva": 34.9,
+      "power_factor": 0.94,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2026-01",
+      "period": "2026-01",
+      "amount_inr": 17863,
+      "units_kwh": 2604,
+      "max_demand_kva": 35.6,
+      "power_factor": 0.94,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2025-12",
+      "period": "2025-12",
+      "amount_inr": 17603,
+      "units_kwh": 2562,
+      "max_demand_kva": 35,
+      "power_factor": 0.94,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2025-11",
+      "period": "2025-11",
+      "amount_inr": 18091,
+      "units_kwh": 2642,
+      "max_demand_kva": 36,
+      "power_factor": 0.94,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2025-10",
+      "period": "2025-10",
+      "amount_inr": 18584,
+      "units_kwh": 2722,
+      "max_demand_kva": 37.1,
+      "power_factor": 0.94,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2025-09",
+      "period": "2025-09",
+      "amount_inr": 19825,
+      "units_kwh": 2924,
+      "max_demand_kva": 39.8,
+      "power_factor": 0.95,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2025-08",
+      "period": "2025-08",
+      "amount_inr": 20617,
+      "units_kwh": 3053,
+      "max_demand_kva": 41.5,
+      "power_factor": 0.95,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2025-07",
+      "period": "2025-07",
+      "amount_inr": 19452,
+      "units_kwh": 2864,
+      "max_demand_kva": 38.9,
+      "power_factor": 0.95,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2025-06",
+      "period": "2025-06",
+      "amount_inr": 18281,
+      "units_kwh": 2674,
+      "max_demand_kva": 36.3,
+      "power_factor": 0.95,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2025-05",
+      "period": "2025-05",
+      "amount_inr": 17262,
+      "units_kwh": 2509,
+      "max_demand_kva": 34,
+      "power_factor": 0.95,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2025-04",
+      "period": "2025-04",
+      "amount_inr": 16248,
+      "units_kwh": 2344,
+      "max_demand_kva": 31.8,
+      "power_factor": 0.95,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2025-03",
+      "period": "2025-03",
+      "amount_inr": 15831,
+      "units_kwh": 2277,
+      "max_demand_kva": 30.8,
+      "power_factor": 0.95,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2025-02",
+      "period": "2025-02",
+      "amount_inr": 16173,
+      "units_kwh": 2333,
+      "max_demand_kva": 31.5,
+      "power_factor": 0.96,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2025-01",
+      "period": "2025-01",
+      "amount_inr": 16509,
+      "units_kwh": 2388,
+      "max_demand_kva": 32.2,
+      "power_factor": 0.96,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2024-12",
+      "period": "2024-12",
+      "amount_inr": 16249,
+      "units_kwh": 2346,
+      "max_demand_kva": 31.6,
+      "power_factor": 0.96,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    },
+    {
+      "id": "demo-bill-2024-11",
+      "period": "2024-11",
+      "amount_inr": 16742,
+      "units_kwh": 2426,
+      "max_demand_kva": 32.7,
+      "power_factor": 0.96,
+      "confidence": "high",
+      "source": "DEMO_DATASET_NOT_FOR_BILLING"
+    }
+  ]
+}

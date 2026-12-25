@@ -1,0 +1,11 @@
+node_modules
+.pnpm-store
+.next
+storybook-static
+.git
+.pytest_cache
+__pycache__
+*.pyc
+.env
+.env.*
+!.env.example

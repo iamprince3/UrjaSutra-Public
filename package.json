@@ -1,0 +1,22 @@
+{
+  "name": "urjasutra",
+  "version": "0.1.0",
+  "private": true,
+  "description": "UrjaSutra — an AI electricity decision platform for India.",
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "dev": "npm --prefix apps/web run dev",
+    "build": "npm --prefix apps/web run build",
+    "lint": "npm --prefix apps/web run lint",
+    "typecheck": "npm --prefix apps/web run typecheck",
+    "storybook": "npm --prefix apps/web run storybook",
+    "storybook:build": "npm --prefix apps/web run storybook:build",
+    "test": "npm --prefix apps/web test",
+    "test:e2e": "npm --prefix apps/web run test:e2e",
+    "i18n:check": "python tools/check_i18n.py",
+    "api:test": "python -m pytest apps/api/tests",
+    "api:dev": "python -m uvicorn app.main:app --app-dir apps/api --reload --port 8000",
+    "release:check": "npm run i18n:check && npm run typecheck && npm run test && npm run api:test",
+    "phase0:check": "npm run release:check"
+  }
+}

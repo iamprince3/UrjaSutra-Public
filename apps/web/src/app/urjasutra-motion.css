@@ -1,0 +1,50 @@
+@keyframes urja-fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes urja-pulse {
+  0%, 100% { opacity: .65; }
+  50% { opacity: 1; }
+}
+.urja-reveal { animation: urja-fade-up .55s ease-out both; }
+.urja-hover {
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.urja-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(15, 118, 110, .09);
+}
+.urja-skeleton {
+  animation: urja-pulse 1.5s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+/* Connect animations to existing UrjaSutra dashboard classes. */
+.card-interactive {
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+  will-change: auto;
+}
+.card-interactive:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(15, 118, 110, 0.09);
+}
+.btn-interactive {
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.btn-interactive:hover {
+  transform: translateY(-1px);
+}
+.btn-interactive:active {
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .card-interactive, .btn-interactive {
+    transition: none !important;
+    transform: none !important;
+  }
+}

@@ -1,0 +1,104 @@
+# UrjaSutra
+
+![UrjaSutra workflow schematic, not a UI screenshot](docs/portfolio-architecture.svg)
+
+[Engineering case study](docs/PORTFOLIO-CASE-STUDY.md) · [Local instructions](#run-locally)
+
+This is the documented Phase 0–11 demo, not a connected utility service. Data and tariff records are synthetic samples, chat is rule-based, and adapters are mocks. No rates, savings, hardware responses or production readiness were verified anew.
+
+
+UrjaSutra is an AI electricity decision platform for India. It follows the journey **Read → Understand → Diagnose → Simulate → Optimize → Act**.
+
+This repository now contains an integrated **Phase 0–11 demo release**. It connects the user-facing workflow surfaces to deterministic demo API engines, source-labelled sample data, SQLAlchemy/Alembic domain boundaries, and typed mock adapters.
+
+## Release boundary
+
+This release is intentionally safe to review before production credentials are available:
+
+- Demo data is synthetic and marked `DEMO_DATASET_NOT_FOR_BILLING`.
+- Tariff records are `SAMPLE_NOT_OFFICIAL`; no official rates are invented.
+- Upload, OCR, AI, authentication, notification, hardware, and utility integrations are represented by deterministic or mock boundaries.
+- Simulation outputs are labelled estimates and expose assumptions.
+- AI chat is a rule-based demo with a numeric-grounding contract; no LLM provider is connected.
+- No real account identifiers, live meter data, physical commands, or production savings claims are included.
+
+## What is included
+
+- Next.js App Router shell with English and Hindi active plus the full 22-locale registry and fallback catalogs.
+- Landing, demo authentication/onboarding, dashboard, bills, upload pipeline, historical analysis, savings opportunities, sample tariff registry, simulator, grounded AI demo, solar/battery, EV, audit, alerts, reports, and settings surfaces.
+- FastAPI endpoints under `/api/v1/demo/*` for the integrated workflow.
+- Deterministic Decimal-based demo engines for bill history, trends, anomaly wording, opportunity ranking, simulation, and numeric-grounded chat responses.
+- SQLAlchemy 2 domain models and Alembic migration for organizations, users, properties, meters, bills, bill fields, tariffs, interval records, simulations, conversations, and audit logs.
+- JSON Schemas for extracted bills, tariffs, and savings opportunities.
+- Typed adapter contracts and mock implementations for meter, MQTT, Modbus, inverter, EV charger, BMS, building-management, and utility APIs.
+- Storybook, Vitest, Playwright/axe setup, i18n key checks, API tests, and CI/pre-commit configuration.
+
+## Run locally
+
+Prerequisites: Node.js 20+, Corepack/pnpm 9, Python 3.12, uv, and Docker Compose.
+
+```text
+copy .env.example .env
+corepack enable
+pnpm install
+uv sync --project apps/api --group dev
+docker compose up --build
+```
+
+Open:
+
+```text
+http://localhost:3000/en
+http://localhost:3000/hi
+http://localhost:3000/en/dashboard
+http://localhost:3000/en/upload
+http://localhost:3000/en/simulator
+http://localhost:3000/en/chat
+http://localhost:6006
+http://localhost:8000/health
+http://localhost:8000/api/v1/demo/dashboard
+```
+
+Run validation:
+
+```text
+pnpm i18n:check
+pnpm typecheck
+pnpm lint
+pnpm test
+pnpm api:test
+pnpm test:e2e
+```
+
+Python-only static validation:
+
+```text
+python tools/check_i18n.py
+python -m compileall -q apps/api
+```
+
+## Hosting status
+
+The code is deployment-ready as a demo container stack, but it has not been published to an online provider because no provider, project, domain, or cloud account was specified. “India” was received as the target market/region, not as a hosting destination. The final deployment step requires an explicit provider and destination plus secrets supplied through that provider’s secret manager.
+
+Recommended production shape once a destination is provided:
+
+- Next.js web service
+- FastAPI API service
+- Managed PostgreSQL 16
+- Managed Redis
+- S3-compatible object storage
+- Secret-managed OCR/LLM/auth/email providers
+- HTTPS domain and region selected for Indian users
+
+## Verification status
+
+Static checks are expected to run without network or package installation. Full runtime checks require the declared dependencies and Docker engine. The release does not claim production hosting, real OCR/AI, official tariffs, live utility data, or hardware connectivity until those external boundaries are explicitly configured and verified.
+
+## Public source edition and privacy
+
+This is a clean public snapshot of the original application code. The privately retained repository is not made public. The saved SQLite database and its user/bill/conversation records, development backup files, generated build metadata and scratch scripts are deliberately excluded.
+
+Public-only identity literals in the existing demo seed code and UI were normalized to explicit demo names and synthetic identifiers; no real address is included. The numerical fixtures are original illustrative demo inputs, not verified invoices or utility records. The repository keeps its original algorithm implementation and demo boundaries; no new runtime test was claimed. Use only local development defaults and never deploy the demo credential settings to production. The local data store is newly initialized by the application. The original CI definition is retained as documentation rather than enabled automatically.
+
+[MIT License](LICENSE) · [Rights and dataset scope](LICENSE-SCOPE.md)

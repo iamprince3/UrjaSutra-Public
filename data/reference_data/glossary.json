@@ -1,0 +1,11 @@
+{
+  "status": "FOUNDATION_WITH_ENGLISH_AND_HINDI_TERMS",
+  "terms": {
+    "energy_charge": { "en": { "preferred": "energy charge", "keep_english": false, "definition": "Charge based on energy consumed." }, "hi": { "preferred": "ऊर्जा शुल्क", "keep_english": false, "definition": "उपयोग की गई ऊर्जा पर आधारित शुल्क।" } },
+    "power_factor": { "en": { "preferred": "power factor", "keep_english": true, "definition": "How effectively electrical power is used." }, "hi": { "preferred": "पावर फैक्टर", "keep_english": true, "definition": "विद्युत शक्ति के प्रभावी उपयोग का संकेतक।" } },
+    "maximum_demand": { "en": { "preferred": "maximum demand", "keep_english": true, "definition": "Highest measured demand in the billing period." }, "hi": { "preferred": "अधिकतम मांग", "keep_english": false, "definition": "बिलिंग अवधि में दर्ज सबसे अधिक मांग।" } },
+    "kwh": { "en": { "preferred": "kWh", "keep_english": true, "definition": "Standard unit of electrical energy." }, "hi": { "preferred": "kWh", "keep_english": true, "definition": "विद्युत ऊर्जा की मानक इकाई।" } },
+    "tod": { "en": { "preferred": "time of day", "keep_english": true, "definition": "Tariff periods with different time-based rules." }, "hi": { "preferred": "टाइम ऑफ डे", "keep_english": true, "definition": "समय के आधार पर अलग टैरिफ अवधि।" } },
+    "net_metering": { "en": { "preferred": "net metering", "keep_english": true, "definition": "Accounting for imported and exported energy." }, "hi": { "preferred": "नेट मीटरिंग", "keep_english": true, "definition": "आयात और निर्यात ऊर्जा का हिसाब।" } }
+  }
+}

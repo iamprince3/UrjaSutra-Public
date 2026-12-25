@@ -1,0 +1,28 @@
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.13.0
+    hooks:
+      - id: ruff
+        args: [--fix]
+      - id: ruff-format
+  - repo: https://github.com/psf/black-pre-commit
+    rev: 25.9.0
+    hooks:
+      - id: black
+  - repo: https://github.com/pre-commit/mirrors-prettier
+    rev: v3.6.2
+    hooks:
+      - id: prettier
+        files: "\\.(json|md|css|mjs|ts|tsx|yaml|yml)$"
+  - repo: local
+    hooks:
+      - id: eslint
+        name: eslint
+        entry: pnpm --filter @urjasutra/web lint
+        language: system
+        pass_filenames: false
+      - id: i18n-check
+        name: i18n key check
+        entry: python tools/check_i18n.py
+        language: system
+        pass_filenames: false

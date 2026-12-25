@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://urjasutra.local/schemas/opportunity.schema.json",
+  "title": "UrjaSutra savings opportunity",
+  "type": "object",
+  "required": ["id", "title_key", "why_detected_key", "impact", "calculation_steps", "assumptions", "confidence", "required_action_key", "verification_required"],
+  "properties": {
+    "id": { "type": "string" },
+    "title_key": { "type": "string" },
+    "why_detected_key": { "type": "string" },
+    "evidence": { "type": "array" },
+    "impact": { "type": "object", "required": ["min", "max", "currency", "period"], "properties": { "min": { "type": ["number", "null"] }, "max": { "type": ["number", "null"] }, "currency": { "type": "string" }, "period": { "type": "string" } }, "additionalProperties": false },
+    "calculation_steps": { "type": "array" },
+    "assumptions": { "type": "array" },
+    "confidence": { "type": "string", "enum": ["high", "medium", "low"] },
+    "required_action_key": { "type": "string" },
+    "verification_required": { "type": "boolean" },
+    "verifier_type": { "type": ["string", "null"] }
+  },
+  "additionalProperties": false
+}

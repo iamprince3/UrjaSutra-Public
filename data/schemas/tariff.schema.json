@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://urjasutra.local/schemas/tariff.schema.json",
+  "title": "UrjaSutra tariff version",
+  "type": "object",
+  "required": ["utility", "state", "version", "status", "source_reference", "energy", "demand", "fixed", "tod", "pf", "taxes", "other_charges"],
+  "properties": {
+    "utility": { "type": "string", "minLength": 1 },
+    "state": { "type": "string", "minLength": 1 },
+    "consumer_category": { "type": "string" },
+    "voltage_level": { "type": "string" },
+    "version": { "type": "string", "minLength": 1 },
+    "status": { "type": "string", "enum": ["VERIFIED", "UNVERIFIED", "SAMPLE_NOT_OFFICIAL", "EXPIRED"] },
+    "effective_from": { "type": ["string", "null"], "format": "date" },
+    "effective_to": { "type": ["string", "null"], "format": "date" },
+    "billing_basis": { "type": "string", "enum": ["kWh", "kVAh", "mixed"] },
+    "energy": { "type": "object" },
+    "demand": { "type": "object" },
+    "fixed": { "type": "object" },
+    "tod": { "type": "object" },
+    "pf": { "type": "object" },
+    "taxes": { "type": "array" },
+    "other_charges": { "type": "array" },
+    "source_reference": {
+      "type": "object",
+      "required": ["order_no", "commission", "url"],
+      "properties": { "order_no": { "type": ["string", "null"] }, "commission": { "type": ["string", "null"] }, "url": { "type": ["string", "null"], "format": "uri-reference" } },
+      "additionalProperties": false
+    },
+    "verified_by": { "type": ["string", "null"] },
+    "verified_at": { "type": ["string", "null"], "format": "date-time" }
+  },
+  "additionalProperties": false
+}

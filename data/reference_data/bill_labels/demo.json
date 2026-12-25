@@ -1,0 +1,10 @@
+{
+  "utility": "DEMO",
+  "status": "DEMO_ONLY",
+  "labels": {
+    "units_consumed": ["units consumed", "energy units", "kWh", "यूनिट", "खपत"],
+    "max_demand_kva": ["maximum demand", "MD", "kVA", "अधिकतम मांग"],
+    "power_factor": ["power factor", "PF", "पावर फैक्टर"],
+    "total_amount": ["total", "net amount", "कुल राशि"]
+  }
+}

@@ -1,0 +1,17 @@
+export const coreGlossaryTerms = [
+  'energy charge',
+  'fixed charge',
+  'demand charge',
+  'maximum demand',
+  'contract demand',
+  'power factor',
+  'kWh',
+  'kVAh',
+  'kVA',
+  'kW',
+  'TOD',
+  'net metering',
+  'battery',
+  'state of charge',
+  'payback',
+] as const;

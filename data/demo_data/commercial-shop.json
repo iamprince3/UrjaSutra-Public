@@ -1,0 +1,15 @@
+{
+  "status": "DEMO_ONLY",
+  "profile_id": "demo-commercial-shop",
+  "profile_type": "commercial",
+  "label": "DEMO ENVIRONMENT",
+  "source": "DEMO_DATASET_NOT_FOR_BILLING",
+  "utility": "SAMPLE_REGISTRY_ONLY",
+  "account_number": "MASKED-DEMO",
+  "bills_endpoint": "/api/v1/demo/bills",
+  "notes": [
+    "Values are deterministic demo inputs.",
+    "No official tariff rate is included.",
+    "Do not use for billing decisions or electrical installation changes."
+  ]
+}
