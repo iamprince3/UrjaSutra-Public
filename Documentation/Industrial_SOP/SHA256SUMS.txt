@@ -1,0 +1,2 @@
+e444e10f80f2b61af09fcfae07c8a706e23531ef25dc18c3c71c50aa97136fce  UrjaSutra_Technical_Report_and_SOP.pdf
+a68d9bde8834d9ff6c4a609f7835235636b10122637ef4f9f979be88cb516ecb  UrjaSutra_README_SOP.md
