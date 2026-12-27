@@ -102,3 +102,10 @@ This is a clean public snapshot of the original application code. The privately 
 Public-only identity literals in the existing demo seed code and UI were normalized to explicit demo names and synthetic identifiers; no real address is included. The numerical fixtures are original illustrative demo inputs, not verified invoices or utility records. The repository keeps its original algorithm implementation and demo boundaries; no new runtime test was claimed. Use only local development defaults and never deploy the demo credential settings to production. The local data store is newly initialized by the application. The original CI definition is retained as documentation rather than enabled automatically.
 
 [MIT License](LICENSE) · [Rights and dataset scope](LICENSE-SCOPE.md)
+
+## Professional engineering documentation
+
+- [Technical report (PDF)](docs/Professional_Report.pdf) — 7 pages, project architecture, process flow, demonstrated scope and validation boundaries.
+- [Professional presentation (PowerPoint)](docs/Professional_Presentation.pptx) — 8 editable slides with standard fade transitions.
+
+Synthetic demo and mock adapters only; no runtime screenshot, live tariff or utility connection is claimed.
