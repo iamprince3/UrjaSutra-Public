@@ -431,7 +431,7 @@ def get_dashboard_data(site_id: str, db: Session = Depends(get_db)):
         },
         "energy_health": {
             "this_month_cost": curr_cost,
-            "cost_change_pct": variance["what_changed"]["cost"]["percentage"],
+            "cost_change_pct": what_changed_normalized["cost"]["percentage"],
             "period": curr_period,
             "consumption_kwh": curr_units,
             "demand_kw": curr_demand,

@@ -109,3 +109,14 @@ Public-only identity literals in the existing demo seed code and UI were normali
 - [Professional presentation (PowerPoint)](docs/Professional_Presentation.pptx) — 8 editable slides with standard fade transitions.
 
 Synthetic demo and mock adapters only; no runtime screenshot, live tariff or utility connection is claimed.
+
+
+## Local demo dashboard regression (27 December 2026)
+
+A fresh, isolated synthetic SQLite run identified an HTTP 500 from an undefined `variance` variable in the dashboard response. The response now reuses the already-computed `what_changed_normalized.cost.percentage` value; no calculation, input data, authentication, integration or deployment logic was changed.
+
+- The [new regression](apps/api/tests/test_dashboard_response.py) failed on the prior source with the same NameError and then passed after the one-line fix.
+- All original API tests plus the regression: **27/27 passed** using the pinned Python dependency lock (one dependency deprecation warning).
+- The actual local `GET /health` and `GET /api/v1/dashboard/default` returned HTTP 200 on a newly initialized synthetic database. For the illustrative seed costs ₹18,640 vs ₹17,180, both response fields agree on 8.5% (rounded to one decimal).
+
+This is a limited local demo/API regression confirmation, not a production deployment, external tariff validation, verified savings, or physical grid connection. No real accounts or service credentials were used.
