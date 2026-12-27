@@ -1,0 +1,155 @@
+{
+  "capture_date": "2026-12-27",
+  "source_base_commit": "b9448d7bea3bde7adfed1a2cfe6d06fef998c3a5",
+  "scope": "Actual corrected local public source; fresh synthetic-only seeded database; no external APIs, real data, credentials, physical commissioning, deployment or production claim.",
+  "environment": {
+    "node": "24.24.0",
+    "pnpm": "9.15.4",
+    "pinned_frontend_packages": 933,
+    "pinned_fastapi": "0.116.1",
+    "next": "15.5.27",
+    "python": "3.12.16"
+  },
+  "checks": {
+    "api_tests": "27/27",
+    "frontend_tests": "8/8",
+    "typescript_no_emit": "PASS",
+    "api_dashboard_actual_http": 200,
+    "frontend_browser_before_fix": "React rejected structured dimension objects",
+    "weighted_scores": [
+      "18/20",
+      "4/20",
+      "7/15"
+    ]
+  },
+  "frontend_git_blob_shas": {
+    "apps/web/src/app/[locale]/(app)/dashboard/page.tsx": "b5f0b1e46da0e4019e13275a0e147ecb3661c935",
+    "apps/web/src/lib/health-score.ts": "7d26999febf03dd43d08c24cd47939a9ae7eef88",
+    "apps/web/src/lib/health-score.test.ts": "dda2ba0c15245c90b191a33ff183b62df157279d"
+  },
+  "screenshots": [
+    {
+      "route": "/en",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "status": 200,
+      "page_errors": [],
+      "browser_http_errors": [],
+      "failed_requests": [],
+      "blocked_external_hosts": [],
+      "api_responses": [],
+      "console_warnings_or_errors": [],
+      "weighted_scores_verified": null,
+      "name": "actual-landing-desktop.png",
+      "bytes": 155794,
+      "sha256": "c04f1c78162b2ab0f2dac5b8453387c923b38e7a8abde24c7c58b00f36ffe6e7"
+    },
+    {
+      "route": "/en/dashboard",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "status": 200,
+      "page_errors": [],
+      "browser_http_errors": [],
+      "failed_requests": [],
+      "blocked_external_hosts": [],
+      "api_responses": [
+        [
+          200,
+          "/api/v1/notifications"
+        ],
+        [
+          200,
+          "/api/v1/sites"
+        ],
+        [
+          200,
+          "/api/v1/dashboard/default"
+        ]
+      ],
+      "console_warnings_or_errors": [],
+      "weighted_scores_verified": [
+        "18/20",
+        "4/20",
+        "7/15"
+      ],
+      "name": "actual-dashboard-desktop.png",
+      "bytes": 229611,
+      "sha256": "2e68ba391fca989f5c5f00c1cb50dfcf248445a6f0e794f13d3a5b242db03811"
+    },
+    {
+      "route": "/en/dashboard",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "status": 200,
+      "page_errors": [],
+      "browser_http_errors": [],
+      "failed_requests": [],
+      "blocked_external_hosts": [],
+      "api_responses": [
+        [
+          200,
+          "/api/v1/notifications"
+        ],
+        [
+          200,
+          "/api/v1/sites"
+        ],
+        [
+          200,
+          "/api/v1/dashboard/default"
+        ]
+      ],
+      "console_warnings_or_errors": [],
+      "weighted_scores_verified": [
+        "18/20",
+        "4/20",
+        "7/15"
+      ],
+      "name": "actual-dashboard-health-detail.png",
+      "bytes": 170742,
+      "sha256": "de083d445b62dc87290e8b93a24a01aba4f8b8d4c4a752a5e956bcf136e64567"
+    },
+    {
+      "route": "/en/dashboard",
+      "viewport": [
+        390,
+        844
+      ],
+      "status": 200,
+      "page_errors": [],
+      "browser_http_errors": [],
+      "failed_requests": [],
+      "blocked_external_hosts": [],
+      "api_responses": [
+        [
+          200,
+          "/api/v1/notifications"
+        ],
+        [
+          200,
+          "/api/v1/sites"
+        ],
+        [
+          200,
+          "/api/v1/dashboard/default"
+        ]
+      ],
+      "console_warnings_or_errors": [],
+      "weighted_scores_verified": [
+        "18/20",
+        "4/20",
+        "7/15"
+      ],
+      "name": "actual-dashboard-mobile.png",
+      "bytes": 96589,
+      "sha256": "1100e7f774e8bc0bf37f46c6a7dddeb58a88e8ab9990ffa4b7110a8e6219c606"
+    }
+  ]
+}

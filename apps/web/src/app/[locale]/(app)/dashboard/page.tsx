@@ -11,6 +11,7 @@ import { Link } from '@/i18n/navigation';
 import { formatCurrency, formatNumber, formatDecimal } from '@/i18n/formatters';
 import type { LocaleCode } from '@/i18n/locales';
 import { api } from '@/lib/api-client';
+import { formatHealthDimension } from '@/lib/health-score';
 
 import { UrjaTwin } from '@/components/twin/urja-twin';
 import { ScrollReveal } from '@/components/motion/scroll-reveal';
@@ -515,15 +516,15 @@ export default function DashboardPage() {
                 <div className="space-y-2 mt-2 pt-2 border-t border-[var(--border)] text-xs">
                   <div className="flex justify-between">
                     <span>{t('healthScoreDimensions.demandFactor')}</span>
-                    <span className="font-bold">{energy_health?.dimensions?.demand_control ?? '—'}/100</span>
+                    <span className="font-bold">{formatHealthDimension(energy_health?.dimensions?.demand)}</span>
                   </div>
                   <div className="flex justify-between">
                     <span>{t('healthScoreDimensions.powerFactorHealth')}</span>
-                    <span className="font-bold text-red-600">{energy_health?.dimensions?.power_factor ?? '—'}/100</span>
+                    <span className="font-bold text-red-600">{formatHealthDimension(energy_health?.dimensions?.power_factor)}</span>
                   </div>
                   <div className="flex justify-between">
                     <span>{t('healthScoreDimensions.costEfficiency')}</span>
-                    <span className="font-bold">{energy_health?.dimensions?.cost_efficiency ?? '—'}/100</span>
+                    <span className="font-bold">{formatHealthDimension(energy_health?.dimensions?.cost_efficiency)}</span>
                   </div>
                 </div>
               </div>

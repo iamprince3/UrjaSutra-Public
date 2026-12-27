@@ -108,7 +108,7 @@ Public-only identity literals in the existing demo seed code and UI were normali
 - [Technical report (PDF)](docs/Professional_Report.pdf) — 7 pages, project architecture, process flow, demonstrated scope and validation boundaries.
 - [Professional presentation (PowerPoint)](docs/Professional_Presentation.pptx) — 8 editable slides with standard fade transitions.
 
-Synthetic demo and mock adapters only; no runtime screenshot, live tariff or utility connection is claimed.
+The original professional documents reflect synthetic demo and mock-adapter scope; they predate the limited public-source runtime captures documented below. No live tariff or utility connection is claimed.
 
 
 ## Local demo dashboard regression (27 December 2026)
@@ -120,3 +120,20 @@ A fresh, isolated synthetic SQLite run identified an HTTP 500 from an undefined 
 - The actual local `GET /health` and `GET /api/v1/dashboard/default` returned HTTP 200 on a newly initialized synthetic database. For the illustrative seed costs ₹18,640 vs ₹17,180, both response fields agree on 8.5% (rounded to one decimal).
 
 This is a limited local demo/API regression confirmation, not a production deployment, external tariff validation, verified savings, or physical grid connection. No real accounts or service credentials were used.
+
+
+## Actual synthetic-data browser captures (27 December 2026)
+
+![Actual public source landing, Chromium desktop](docs/showcase/screenshots/actual-landing-desktop.png)
+
+| Local synthetic demo dashboard (desktop) | Local synthetic demo dashboard (mobile) |
+| --- | --- |
+| ![Actual dashboard desktop](docs/showcase/screenshots/actual-dashboard-desktop.png) | ![Actual dashboard mobile](docs/showcase/screenshots/actual-dashboard-mobile.png) |
+
+![Actual weighted energy health score details](docs/showcase/screenshots/actual-dashboard-health-detail.png)
+
+These screenshots show the real corrected public source, running locally with the pinned frontend and API dependencies and a fresh **synthetic-only SQLite database** seeded by the public code. Every amount, site field, observation, forecast and displayed saving is illustrative. Existing marketing copy, the application's internal “Verified Bill” / “Verified Measurement” labels and tariff language are not evidence of actual customers, bills, meters, verified tariffs, connected utilities, savings, external AI or production operation.
+
+The actual dashboard browser revealed a second issue after the API fix: React could not render structured health-dimension objects as text. The UI now reads the documented `demand`, `power_factor` and `cost_efficiency` keys and formats each actual `score/max`, rather than displaying an object or using a hardcoded denominator. No other interface, seed, calculation or integration logic was changed. The synthetic sample renders 18/20, 4/20 and 7/15 exactly.
+
+Verification: 27/27 API tests, 8/8 frontend unit tests (including two new formatter cases) and TypeScript no-emit check passed. Actual Chromium emulation at 1440×1000 and 390×844: landing/dashboard HTTP 200; all dashboard site, notification and data API requests HTTP 200; no browser page/console errors, failed requests, HTTP errors or external browser requests observed. Desktop health details were scrolled into view and captured. [Capture manifest and SHA-256](docs/showcase/screenshots/runtime-captures.json). No authenticated or external integrations, real data, physical devices, production hosting or full feature suite were tested.
