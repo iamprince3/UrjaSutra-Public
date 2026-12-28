@@ -137,3 +137,12 @@ These screenshots show the real corrected public source, running locally with th
 The actual dashboard browser revealed a second issue after the API fix: React could not render structured health-dimension objects as text. The UI now reads the documented `demand`, `power_factor` and `cost_efficiency` keys and formats each actual `score/max`, rather than displaying an object or using a hardcoded denominator. No other interface, seed, calculation or integration logic was changed. The synthetic sample renders 18/20, 4/20 and 7/15 exactly.
 
 Verification: 27/27 API tests, 8/8 frontend unit tests (including two new formatter cases) and TypeScript no-emit check passed. Actual Chromium emulation at 1440×1000 and 390×844: landing/dashboard HTTP 200; all dashboard site, notification and data API requests HTTP 200; no browser page/console errors, failed requests, HTTP errors or external browser requests observed. Desktop health details were scrolled into view and captured. [Capture manifest and SHA-256](docs/showcase/screenshots/runtime-captures.json). No authenticated or external integrations, real data, physical devices, production hosting or full feature suite were tested.
+
+
+## Reproduction reference index
+
+Pinned Python+Node; external data/connectivity not verified; no actual utility service.
+
+- Project-specific technical documentation: [Documentation/Industrial_SOP/UrjaSutra_README_SOP.md](https://github.com/iamprince3/UrjaSutra-Public/blob/8dc414ae939daa3706b1242e290648422646d76a/Documentation/Industrial_SOP/UrjaSutra_README_SOP.md)
+- Dependency/installation manifest: [apps/api/pyproject.toml](https://github.com/iamprince3/UrjaSutra-Public/blob/8dc414ae939daa3706b1242e290648422646d76a/apps/api/pyproject.toml)
+- Dependency/installation manifest: [apps/api/requirements.txt](https://github.com/iamprince3/UrjaSutra-Public/blob/8dc414ae939daa3706b1242e290648422646d76a/apps/api/requirements.txt)
